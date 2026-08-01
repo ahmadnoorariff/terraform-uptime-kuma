@@ -1,0 +1,15 @@
+# Terraform - JANGAN commit
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Variable files (kadang ada secret)
+*.tfvars
+*.tfvars.json
+
+# Crash log
+crash.log
+crash.*.log
